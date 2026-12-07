@@ -1,6 +1,6 @@
 cask "regexpilot" do
-  version "1.5.1"
-  sha256 "f1b65772d158fa42025f677490e833fa3da812bd68d4b14272aa997df05c07c3"
+  version "1.5.2"
+  sha256 "b676512528cb1abcba660c9b5b2fd5357a9d0dd7f0a5cac3a4aee10f3f231907"
 
   # No `verified:` — Homebrew deprecated it. If you ever re-add and remove it
   # by hand, drop the TRAILING COMMA on the url line with it: Ruby then parses
