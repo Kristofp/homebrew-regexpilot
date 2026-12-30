@@ -1,20 +1,21 @@
-# Homebrew Tap for RegexPilot
-
+# Homebrew tap for RegexPilot
 
 ![RegexPilot](screenshot.png)
 
+[RegexPilot](https://regexpilot.com/) is a visual regex editor, builder and tester for Mac. It draws your pattern, runs it on the real engines of 21 languages, and works offline.
+
+## Install
+
 ```bash
-brew tap Kristofp/homebrew-regexpilot
-brew install --cask regexpilot
+brew install --cask kristofp/regexpilot/regexpilot-2
 ```
 
-[RegexPilot](https://regexpilot.com) is a visual regex builder for macOS that runs patterns against real language engines — CPython, MRI Ruby, GraalVM, .NET, PCRE PHP, system Perl, system Swift — instead of approximating via JavaScript. 21 flavors, AI-assisted, AST-driven editor, works offline.
+Needs a Mac with Apple silicon (M1 or later) and macOS 14 or later.
 
-## Requirements
+JavaScript and TypeScript are free. All 21 languages are free for 30 days, then €19 once.
 
-- macOS 14 (Sonoma) or later
-- Apple Silicon or Intel (universal binary)
+## From version 1
 
-## Version
+Homebrew no longer offers version 1. An installed version 1 keeps working, and `brew upgrade` leaves it alone.
 
-This tap tracks stable releases. For the latest beta, download directly from [regexpilot.com](https://regexpilot.com).
+To move to version 2, first run `brew uninstall --cask regexpilot`; your settings and patterns stay. A license for version 1 does not unlock version 2.
