@@ -1,8 +1,8 @@
 # Version 2 has a name of its own. Under the name of version 1, `brew upgrade` would
 # put it over a paid version 1, whose license it does not take.
 cask "regexpilot-2" do
-  version "2.0.3"
-  sha256 "710bb1f3c6183e22902ef36da892f952420986da8f1e2ac769a730027b220800"
+  version "2.0.4"
+  sha256 "e1db7a04fe9f6c8e323ef8f38267e22d2b54f1241488c4f0e3db1d2c0424e49d"
 
   url "https://pub-013d2816deaa41b0b7403efaa3d9a6e9.r2.dev/v2/RegexPilot_#{version}_arm64.dmg"
   name "RegexPilot 2"
